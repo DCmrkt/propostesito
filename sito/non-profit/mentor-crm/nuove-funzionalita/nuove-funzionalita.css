@@ -118,8 +118,8 @@
   box-shadow: 0 0 0 2px #82b2e0, 0 12px 23px #17294244;
 }
 
-.updates-focus-count { top: 28.89%; }
-.updates-focus-field { top: 76.74%; }
+.updates-focus-count { top: 30.078%; }
+.updates-focus-field { top: 75.781%; }
 
 .updates-pointer {
   top: 0;
@@ -145,7 +145,7 @@
   background: currentColor;
 }
 
-.updates-demo-query .updates-pointer { top: 33%; left: 94%; }
+.updates-demo-query .updates-pointer { top: 34%; left: 94%; }
 
 @media (prefers-reduced-motion: no-preference) {
   .updates-demo[data-in-view] .updates-focus-count { animation-name: updates-show-count; }

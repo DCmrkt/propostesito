@@ -1,4 +1,5 @@
 import unittest
+from urllib.parse import urlsplit
 
 from test_routes import ROOT, parse
 
@@ -12,8 +13,9 @@ class MentorUpdates(unittest.TestCase):
         self.assertIn('../#contatti', page.links)
         self.assertEqual(page.headings, 1)
         self.assertIn('video-updater', page.ids)
-        self.assertIn('media/mentor-updater-1080p.mp4', page.links)
-        self.assertIn('media/mentor-updater.it.vtt', page.links)
+        link_paths = [urlsplit(link).path for link in page.links]
+        self.assertIn('media/mentor-updater-1080p.mp4', link_paths)
+        self.assertIn('media/mentor-updater.it.vtt', link_paths)
         content = path.read_text(encoding='utf-8')
         self.assertIn('<h1 id="updates-title"><span>Updater</span></h1>', content)
         self.assertIn('class="updates-subtitle">Nuova funzionalità</p>', content)
@@ -22,6 +24,9 @@ class MentorUpdates(unittest.TestCase):
         self.assertNotIn('webinar', content.lower())
         self.assertNotIn('updates-motion-button', content)
         self.assertNotIn('Controllo dei record e dei campi', content)
+        self.assertNotRegex(content.lower(), r'\bbambin[oi]\b')
+        captions = (path.parent / 'media/mentor-updater.it.vtt').read_text(encoding='utf-8')
+        self.assertNotRegex(captions.lower(), r'\bbambin[oi]\b')
 
     def test_legacy_mentor_url_preserves_deep_links(self):
         redirect = ROOT / 'sito/mentor-crm/nuove-funzionalita/index.html'
