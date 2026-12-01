@@ -55,31 +55,76 @@
   padding: clamp(24px, 4.5vw, 64px);
   border-radius: 28px;
   background: var(--hvd-blush);
+  font-family: var(--font-family);
+}
+
+.automation-intro-overview {
+  display: grid;
+  grid-template-areas: "photo title" "photo story";
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  column-gap: clamp(28px, 4vw, 56px);
+  align-content: center;
+}
+
+.automation-intro-photo {
+  grid-area: photo;
+  align-self: stretch;
+  position: relative;
+  min-height: 340px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #d3ecef;
+}
+
+.automation-intro-photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .mentor-automation-page .hvd-intro-frame h2 {
-  max-width: 32ch;
-  margin: 0 0 24px;
+  grid-area: title;
+  max-width: 25ch;
+  margin: 0 0 20px;
   color: var(--hvd-ink);
-  font-size: clamp(1.65rem, 3.2vw, 2.6rem);
+  font-family: inherit;
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+  font-weight: 800;
   line-height: 1.15;
-  letter-spacing: -.045em;
+  letter-spacing: -.035em;
   text-wrap: balance;
 }
 
 .mentor-automation-page .hvd-intro-story {
-  max-width: 78ch;
-  color: #4b5e63;
-  line-height: 1.75;
+  grid-area: story;
+  max-width: 62ch;
+  color: #384e54;
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  line-height: 1.7;
 }
 
-.mentor-automation-page .hvd-intro-lead {
+.mentor-automation-page .hvd-intro-story p {
+  margin: 0;
+  font: inherit;
+}
+
+.mentor-automation-page .hvd-intro-story p + p {
+  margin-top: 16px;
+}
+
+.mentor-automation-page .hvd-intro-story .hvd-intro-lead {
   color: var(--hvd-ink);
-  font-size: clamp(1.12rem, 1.6vw, 1.3rem);
+  font-weight: 600;
 }
 
 .mentor-automation-page .hvd-intro-method {
-  margin-block: 28px;
+  margin-block: clamp(28px, 4vw, 48px) 28px;
+  padding-top: clamp(22px, 3vw, 34px);
+  border-top: 1px solid #c5e1e4;
 }
 
 .mentor-automation-page .hvd-intro-method-label {
@@ -173,6 +218,21 @@
 }
 
 @media (max-width: 800px) {
+  .automation-intro-overview {
+    grid-template-areas: "title" "photo" "story";
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 20px;
+  }
+
+  .mentor-automation-page .hvd-intro-frame h2 {
+    margin-bottom: 0;
+  }
+
+  .automation-intro-photo {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
   .mentor-automation-page .hvd-intro-points,
   .mentor-automation-page .hvd-features .hvd-feature-row {
     grid-template-columns: minmax(0, 1fr);
