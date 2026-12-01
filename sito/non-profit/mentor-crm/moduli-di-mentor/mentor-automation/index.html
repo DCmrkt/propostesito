@@ -15,7 +15,7 @@
 <meta content="noindex,nofollow" name="robots">
 <link rel="stylesheet" href="../../../../css/divisions.css?v=1"><link rel="canonical" href="./">
 <link rel="stylesheet" href="../module-content.css?v=1">
-<link rel="stylesheet" href="mentor-automation.css?v=20261201-2">
+<link rel="stylesheet" href="mentor-automation.css?v=20261201-3">
 </head>
 <body class="hvd-page mentor-automation-page" data-proposal="1">
 
@@ -96,24 +96,44 @@
 </div>
 </section>
 
-<section class="hvd-features" id="come-funziona" aria-labelledby="hvd-features-title">
+<section class="hvd-features" id="come-funziona" aria-labelledby="hvd-features-title" data-auto-advance>
 <div class="wrap">
 <div class="hvd-section-head">
 <h2 id="hvd-features-title">Come funziona la Mentor Automation</h2>
 <p>Fai crescere il tuo fundraising semplificando le attività ripetitive</p>
 </div>
+<div class="automation-feature-controls">
 <nav class="hvd-feature-nav" aria-label="Esplora le funzionalità">
 <a class="module-tag" href="#workflow">Workflow</a>
 <a class="module-tag" href="#multicanale">Multicanale</a>
-<a class="module-tag" href="#aggiornamenti-crm">Aggiornamenti CRM</a>
+<a class="module-tag" href="#aggiornamenti-crm">Aggiornamento dati</a>
 <a class="module-tag" href="#schedulazione">Schedulazione</a>
 </nav>
+<button class="automation-rotation" type="button" data-feature-rotation aria-pressed="true" hidden>Rotazione automatica</button>
+</div>
 <p class="hvd-slider-hint dc-sr" id="hvd-slider-hint" data-no-edit="">Seleziona una funzionalità o scorri orizzontalmente per esplorarle tutte.</p>
+<div class="automation-feature-workspace">
+<div class="hvd-interface-scene automation-interface-scene" data-feature="workflow" data-no-edit="">
+<figure class="automation-feature-view" data-view="workflow">
+<img class="automation-feature-base" src="media/workflow.webp?v=2" alt="Configurazione di un percorso Mentor con il target selezionato tramite Query Builder" width="1420" height="723" fetchpriority="low" decoding="async">
+<img class="automation-feature-detail" src="media/workflow-dettaglio.webp" alt="" width="373" height="131" fetchpriority="low" decoding="async">
+</figure>
+<figure class="automation-feature-view" data-view="multicanale">
+<img class="automation-feature-base" src="media/workflow.webp?v=2" alt="Sezione Template del percorso Mentor, con i canali email e SMS in ordine di priorità" width="1420" height="723" fetchpriority="low" decoding="async">
+<img class="automation-feature-detail" src="media/multicanale.webp?v=2" alt="" width="378" height="162" fetchpriority="low" decoding="async">
+</figure>
+<figure class="automation-feature-view" data-view="aggiornamenti-crm">
+<img class="automation-feature-base" src="media/aggiornamenti-crm.webp?v=2" alt="Anteprima dimostrativa della tab Aggiornamento dati di Mentor, con Anagrafica, Donazione Regolare, Attività e Donazione" width="1420" height="723" fetchpriority="low" decoding="async">
+<img class="automation-feature-detail automation-feature-tabs" src="media/aggiornamento-tab.webp" alt="" width="137" height="37" fetchpriority="low" decoding="async">
+<img class="automation-feature-detail" src="media/aggiornamento-anagrafica.webp" alt="" width="410" height="224" fetchpriority="low" decoding="async">
+</figure>
+<figure class="automation-feature-view" data-view="schedulazione">
+<img class="automation-feature-base" src="media/schedulazione.webp?v=2" alt="Schedulatore di Mentor con una frequenza mensile impostata per il primo giorno del mese alle 09:00" width="1420" height="723" fetchpriority="low" decoding="async">
+<img class="automation-feature-detail" src="media/schedulazione-dettaglio.webp" alt="" width="414" height="169" fetchpriority="low" decoding="async">
+</figure>
+</div>
 <div class="hvd-feature-list" role="region" aria-label="Le quattro funzionalità di Mentor Automation" aria-describedby="hvd-slider-hint" tabindex="0">
 <article class="hvd-feature-row" id="workflow" aria-labelledby="workflow-title" tabindex="-1">
-<figure class="automation-feature-screen" data-no-edit="">
-<img src="media/workflow.webp" alt="Configurazione di un percorso Mentor con il target selezionato tramite Query Builder" width="679" height="450" loading="eager" fetchpriority="low" decoding="async">
-</figure>
 <div class="hvd-feature-copy">
 <h3 id="workflow-title">Crea workflow su misura per il tuo fundraising</h3>
 <p>Con il <a href="../../#query-builder">Query Builder</a>, selezioni i sostenitori in base al loro profilo, alla storia donativa e alle interazioni registrate nel database. Definisci una sola volta le regole e le azioni da automatizzare, in linea con gli obiettivi della tua organizzazione.</p>
@@ -121,9 +141,6 @@
 </div>
 </article>
 <article class="hvd-feature-row" id="multicanale" aria-labelledby="multicanale-title" tabindex="-1">
-<figure class="automation-feature-screen" data-no-edit="">
-<img src="media/multicanale.webp" alt="Area Template di Mentor per definire la priorità dei mezzi di comunicazione" width="656" height="181" loading="eager" fetchpriority="low" decoding="async">
-</figure>
 <div class="hvd-feature-copy">
 <h3 id="multicanale-title">Marketing automation multicanale</h3>
 <p>Raggiungi i sostenitori con comunicazioni mirate, attraverso il canale più adatto al loro profilo e agli obiettivi della campagna.</p>
@@ -133,20 +150,14 @@
 </div>
 </article>
 <article class="hvd-feature-row" id="aggiornamenti-crm" aria-labelledby="aggiornamenti-crm-title" tabindex="-1">
-<figure class="automation-feature-screen" data-no-edit="">
-<img src="media/aggiornamenti-crm.webp" alt="Esempi dei campi aggiornabili in Mentor, raggruppati per anagrafiche, donazioni, regolari e attività" width="720" height="425" loading="eager" fetchpriority="low" decoding="async">
-</figure>
 <div class="hvd-feature-copy">
 <h3 id="aggiornamenti-crm-title">Automatizza gli aggiornamenti del tuo CRM</h3>
 <p>Un database aggiornato e affidabile è fondamentale per costruire segmentazioni efficaci, pianificare campagne mirate e prendere decisioni di fundraising basate su informazioni di qualità.</p>
-<p>Con Mentor Automation puoi programmare aggiornamenti massivi dei dati secondo regole predefinite: dalla classificazione dei sostenitori allo stato delle donazioni regolari, fino alle informazioni relative a campagne e attività.</p>
+<p>Nella tab <strong>Aggiornamento dati</strong> definisci quali campi aggiornare in blocco, dalla classificazione dei sostenitori allo stato delle donazioni regolari, fino alle informazioni relative a campagne e attività.</p>
 <p>Riduci le operazioni manuali, mantieni più coerenti le informazioni in Mentor e contribuisci a migliorare la Data Quality.</p>
 </div>
 </article>
 <article class="hvd-feature-row" id="schedulazione" aria-labelledby="schedulazione-title" tabindex="-1">
-<figure class="automation-feature-screen" data-no-edit="">
-<img src="media/schedulazione.webp" alt="Schedulatore di Mentor con frequenza mensile, data e ora dimostrative" width="687" height="453" loading="eager" fetchpriority="low" decoding="async">
-</figure>
 <div class="hvd-feature-copy">
 <h3 id="schedulazione-title">Programma le automazioni e mantieni il controllo</h3>
 <p>Con lo schedulatore della Mentor Automation definisci quando avviare i workflow e con quale frequenza eseguirli: ogni ora, in un giorno prestabilito del mese o secondo le tue esigenze.</p>
@@ -154,6 +165,7 @@
 <p>Processi più regolari, meno interventi manuali e maggiore controllo sulle attività programmate.</p>
 </div>
 </article>
+</div>
 </div>
 </div>
 </section>
@@ -279,7 +291,7 @@
 <div class="wrap footer-grid"><p>© Direct Channel · Gruppo Mondadori</p><div class="footer-links"><a href="../../">Mentor CRM</a><a href="../">Moduli</a><a href="../../../mentor-integrazioni/">Integrazioni</a><a href="../../../direct-sense-business-intelligence/">DirectSense</a></div></div>
 </footer>
 <script defer src="../../../../../fundraising-shared/experience.js?v=92"></script>
-<script defer src="../module-features.js?v=1"></script>
+<script defer src="../module-features.js?v=2"></script>
 <script defer src="mentor-automation-hero.js?v=20261201-1"></script>
 </body>
 </html>

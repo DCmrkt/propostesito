@@ -168,33 +168,147 @@
   line-height: 1.6;
 }
 
-.mentor-automation-page .hvd-features .hvd-feature-list {
-  margin-top: 24px;
+.automation-feature-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
 }
 
-.mentor-automation-page .hvd-features .hvd-feature-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 48px);
+.automation-rotation {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--hvd-coral-dark);
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: pointer;
 }
 
-.automation-feature-screen {
-  display: grid;
-  place-items: center;
-  min-width: 0;
-  margin: 0;
-  padding: clamp(14px, 3vw, 30px);
-  border-radius: 24px;
+.automation-rotation:hover,
+.automation-rotation:focus-visible {
   background: var(--hvd-blush);
 }
 
-.automation-feature-screen img {
+.automation-rotation::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  vertical-align: .13em;
+}
+
+.automation-rotation[aria-pressed="true"]::before {
+  background: currentColor;
+}
+
+.automation-feature-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 48px);
+  margin-top: clamp(12px, 2vw, 28px);
+}
+
+.automation-interface-scene {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  aspect-ratio: 1.45;
+  isolation: isolate;
+}
+
+.automation-interface-scene::before {
+  content: "";
+  position: absolute;
+  inset: 5% 2% 2%;
+  z-index: -1;
+  border-radius: 48% 52% 43% 57% / 52% 48% 52% 48%;
+  background: var(--hvd-blush);
+}
+
+.automation-feature-view {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  visibility: hidden;
+}
+
+.automation-interface-scene[data-feature="workflow"] [data-view="workflow"],
+.automation-interface-scene[data-feature="multicanale"] [data-view="multicanale"],
+.automation-interface-scene[data-feature="aggiornamenti-crm"] [data-view="aggiornamenti-crm"],
+.automation-interface-scene[data-feature="schedulazione"] [data-view="schedulazione"] {
+  visibility: visible;
+  --detail-animation: automation-detail-in;
+}
+
+.automation-feature-base,
+.automation-feature-detail {
+  position: absolute;
   display: block;
-  max-width: 100%;
-  width: auto;
   height: auto;
   border-radius: 8px;
-  box-shadow: 0 12px 30px #213c4824;
+}
+
+.automation-feature-base {
+  top: 14%;
+  left: 5%;
+  width: 90%;
+  box-shadow: 0 7px 20px #213c481a;
+}
+
+.automation-feature-detail {
+  top: var(--detail-top, 47%);
+  left: var(--detail-left, 3%);
+  width: var(--detail-width, 62%);
+  border: 1px solid #d5e0e2;
+  background: #fff;
+  box-shadow: 0 8px 21px #213c4826;
+}
+
+.automation-feature-view[data-view="multicanale"] {
+  --detail-left: 35%;
+  --detail-top: 55%;
+}
+
+.automation-feature-view[data-view="aggiornamenti-crm"] {
+  --detail-left: 3%;
+  --detail-top: 34%;
+  --detail-width: 64%;
+}
+
+.automation-feature-tabs {
+  --detail-left: 63%;
+  --detail-top: 11%;
+  --detail-width: 34%;
+}
+
+.automation-feature-view[data-view="schedulazione"] {
+  --detail-left: 33%;
+  --detail-top: 44%;
+  --detail-width: 64%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .automation-feature-detail {
+    animation: var(--detail-animation, none) .32s cubic-bezier(.2, .75, .3, 1) var(--detail-delay, 0s) both;
+  }
+
+  .automation-feature-detail + .automation-feature-detail {
+    --detail-delay: .11s;
+  }
+}
+
+@keyframes automation-detail-in {
+  from { opacity: .35; transform: translate(10px, 10px) scale(.96); }
+  to { opacity: 1; transform: none; }
 }
 
 .mentor-automation-page .hvd-benefits {
@@ -234,16 +348,26 @@
   }
 
   .mentor-automation-page .hvd-intro-points,
-  .mentor-automation-page .hvd-features .hvd-feature-row {
+  .automation-feature-workspace {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .automation-feature-workspace {
+    gap: 8px;
+  }
+
+  .automation-interface-scene {
+    max-width: 610px;
+    justify-self: center;
   }
 
   .mentor-automation-page .hvd-method-item {
     grid-template-columns: 44px minmax(0, 1fr);
     align-items: start;
   }
+}
 
-  .mentor-automation-page .hvd-features .hvd-feature-copy {
-    grid-row: 1;
-  }
+@media print {
+  .automation-feature-workspace { display: block; }
+  .automation-interface-scene, .automation-rotation { display: none; }
 }

@@ -9,6 +9,8 @@
   const scene = section.querySelector('.hvd-interface-scene');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const autoAdvance = section.hasAttribute('data-auto-advance');
+  const rotationToggle = section.querySelector('[data-feature-rotation]');
+  let userPaused = false;
   let requestedIndex = null;
   let settleTimer;
   let rotationTimer;
@@ -19,7 +21,8 @@
 
   function scheduleRotation() {
     clearTimeout(rotationTimer);
-    const canRotate = autoAdvance && !reducedMotion.matches && visible && !document.hidden && !focused && !pointerHeld;
+    if (rotationToggle) rotationToggle.hidden = !autoAdvance || reducedMotion.matches;
+    const canRotate = autoAdvance && !userPaused && !reducedMotion.matches && visible && !document.hidden && !focused && !pointerHeld;
     section.dataset.autoplay = canRotate ? 'playing' : 'paused';
     if (!canRotate) return;
     rotationTimer = setTimeout(() => {
@@ -27,6 +30,12 @@
       scheduleRotation();
     }, 7000);
   }
+
+  rotationToggle?.addEventListener('click', () => {
+    userPaused = !userPaused;
+    rotationToggle.setAttribute('aria-pressed', String(!userPaused));
+    scheduleRotation();
+  });
 
   function currentIndex() {
     const left = track.getBoundingClientRect().left;
@@ -157,4 +166,5 @@
   window.addEventListener('hashchange', finishSelection);
   window.addEventListener('load', updateSelection, { once: true });
   updateSelection();
+  scheduleRotation();
 })();

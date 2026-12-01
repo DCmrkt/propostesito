@@ -39,3 +39,18 @@ class MentorAutomationPage(unittest.TestCase):
         self.assertEqual(set(sources), {"video/mp4", "video/webm"})
         for path in sources.values():
             self.assertTrue((PAGE / path.split("?")[0]).is_file())
+
+    def test_feature_tabs_have_a_synchronised_scene_and_native_update_view(self):
+        page = ModulePage()
+        feature_ids = {
+            attrs["href"][1:] for tag, attrs in page.tags
+            if tag == "a" and attrs.get("class") == "module-tag" and attrs["href"].startswith("#")
+        }
+        views = {attrs["data-view"] for tag, attrs in page.tags if tag == "figure" and "data-view" in attrs}
+        self.assertEqual(views, feature_ids)
+        self.assertTrue(any(attrs.get("data-feature") == "workflow" for _, attrs in page.tags))
+        images = [attrs for tag, attrs in page.tags if tag == "img" and attrs.get("class") == "automation-feature-base"]
+        self.assertEqual(len(images), len(feature_ids))
+        self.assertTrue(any("Aggiornamento dati" in attrs.get("alt", "") for attrs in images))
+        for attrs in images:
+            self.assertTrue((PAGE / attrs["src"].split("?")[0]).is_file())
