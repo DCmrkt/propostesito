@@ -27,6 +27,8 @@
   grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
   gap: clamp(24px, 5vw, 76px);
   align-items: center;
+  min-height: 0;
+  padding-block: clamp(36px, 5vw, 72px);
 }
 
 .module-detail-page .hvd-hero h1 {
@@ -51,20 +53,13 @@
   font-weight: 800;
 }
 
-.module-detail-page .hvd-hero .hvd-subtitle {
-  margin: 0 0 14px;
-  color: var(--module-hero-ink);
-  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
-  font-weight: 700;
-  line-height: 1.45;
-}
-
 .module-detail-page .hvd-hero .lead {
   color: var(--module-hero-ink);
 }
 
 .module-detail-page .hvd-hero .dc-actions {
   gap: 12px;
+  margin-top: 24px;
 }
 
 .module-detail-page .hvd-hero .dc-button,
@@ -285,6 +280,10 @@
 }
 
 @media (max-width: 780px) {
+  .module-detail-page .hvd-hero-grid {
+    padding-block: 36px 24px;
+  }
+
   .module-detail-page .hvd-hero-grid,
   .module-intro-overview,
   .module-detail-page .hvd-features .hvd-feature-row:has(.module-feature-shot) {
