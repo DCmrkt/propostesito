@@ -13,7 +13,7 @@
 <link href="../../../../css/site.css?v=100" rel="stylesheet">
 <link href="../../../../../fundraising-shared/experience.css?v=47" rel="stylesheet">
 <meta content="noindex,nofollow" name="robots">
-<link rel="stylesheet" href="../../../../css/divisions.css?v=1"><link rel="canonical" href="./"><link rel="stylesheet" href="../module-content.css?v=1"><link rel="stylesheet" href="../module-detail.css?v=2"></head>
+<link rel="stylesheet" href="../../../../css/divisions.css?v=1"><link rel="canonical" href="./"><link rel="stylesheet" href="../module-content.css?v=1"><link rel="stylesheet" href="../module-detail.css?v=3"></head>
 <body class="hvd-page module-detail-page" data-proposal="1" style="--hvd-coral:#ec9650;--hvd-coral-dark:#d47a32;--hvd-blush:#fdeee2;--hvd-sky:#ec9650">
 
 <a class="skip-link" href="#contenuto">Vai al contenuto</a>
@@ -45,9 +45,9 @@
 <div class="dc-actions"><a class="dc-button" data-demo="Riconciliazioni" href="#contatti">Richiedi una demo <span aria-hidden="true">↗</span></a><a class="dc-button" href="#come-funziona">Come funziona <span aria-hidden="true">↓</span></a></div>
 </div>
 <figure class="module-hero-motion" data-no-edit="">
-  <video width="1080" height="810" autoplay="" muted="" loop="" playsinline="" preload="metadata" poster="media/mentor-hero-poster.webp" data-module-hero="" aria-label="Riconciliazioni, anteprima dell’interfaccia" aria-describedby="module-hero-description">
-    <source src="media/mentor-hero-alpha.webm" type="video/webm"></source>
-    <source src="media/mentor-hero.mp4" type="video/mp4"></source>
+  <video width="1080" height="810" autoplay="" muted="" loop="" playsinline="" preload="metadata" poster="media/mentor-hero-poster.webp?v=motion2" data-module-hero="" aria-label="Riconciliazioni, anteprima dell’interfaccia" aria-describedby="module-hero-description">
+    <source src="media/mentor-hero-alpha.webm?v=motion2" type="video/webm">
+    <source src="media/mentor-hero.mp4?v=motion2" type="video/mp4">
   </video>
   <figcaption id="module-hero-description" class="dc-sr">Dall'archivio delle riconciliazioni bancarie, si apre la maschera per il confronto, si seleziona il file e si ritrova l'elaborazione completata con il collegamento al file di esito.</figcaption>
 </figure>
@@ -72,25 +72,50 @@
 </div></div>
 </section>
 
-<section class="hvd-features" data-auto-advance="" id="come-funziona" aria-labelledby="hvd-features-title">
-<div class="wrap">
-<div class="hvd-section-head">
-<h2 id="hvd-features-title">Come lavora il confronto</h2>
-</div>
-<div class="module-feature-controls">
-  <nav class="hvd-feature-nav" aria-label="Esplora le funzionalità">
-    <a href="#funzionalita-1" class="module-tag">Periodo e conto</a>
-    <a href="#funzionalita-2" class="module-tag">Metodo e file</a>
-    <a href="#funzionalita-3" class="module-tag">Esiti</a>
-  </nav>
-  <button class="module-feature-rotation" type="button" data-feature-rotation="" aria-label="Rotazione automatica delle funzionalità" aria-pressed="true" hidden=""></button>
-</div>
-<p class="hvd-slider-hint dc-sr" id="hvd-slider-hint" data-no-edit="">Seleziona una funzionalità o scorri orizzontalmente per esplorarle tutte.</p><div class="hvd-feature-list" role="region" aria-label="Funzionalità di Riconciliazioni" tabindex="0" aria-describedby="hvd-slider-hint">
-<article class="hvd-feature-row" id="funzionalita-1" aria-labelledby="funzionalita-1-title" tabindex="-1"><figure class="module-feature-shot" data-no-edit=""><img src="media/feature-1.webp" alt="Nuova riconciliazione in Mentor con date di analisi, formato del tracciato e conto corrente selezionato." width="1160" height="689" decoding="async" loading="lazy"><img src="media/feature-1-detail.webp" alt="" width="658" height="407" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy"><h3 id="funzionalita-1-title">Scegli il periodo e il conto da verificare</h3><p>Il confronto avviene in un intervallo di tempo definito, così controlli esattamente il flusso che ti interessa.</p><p>Prendi in esame il conto su cui devono quadrare le donazioni, senza mescolare movimenti diversi.</p></div></article>
-<article class="hvd-feature-row" id="funzionalita-2" aria-labelledby="funzionalita-2-title" tabindex="-1"><figure class="module-feature-shot" data-no-edit=""><img src="media/feature-2.webp" alt="Modulo Mentor di riconciliazione con file movimenti_novembre.csv pronto per la verifica e filtro Carta di credito." width="1160" height="689" decoding="async" loading="lazy"><img src="media/feature-2-detail.webp" alt="" width="658" height="407" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy"><h3 id="funzionalita-2-title">Scegli il metodo di pagamento e il file da confrontare</h3><p>Carica il tracciato dei movimenti e seleziona il metodo di pagamento da confrontare, per isolare carte, SDD o altri canali.</p></div></article>
-<article class="hvd-feature-row" id="funzionalita-3" aria-labelledby="funzionalita-3-title" tabindex="-1"><figure class="module-feature-shot" data-no-edit=""><img src="media/feature-3.webp" alt="Riconciliazione bancaria di novembre completata in Mentor, con link per aprire il file di esito o rielaborare il confronto." width="1160" height="689" decoding="async" loading="lazy"><img src="media/feature-3-detail.webp" alt="" width="1104" height="124" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy"><h3 id="funzionalita-3-title">Consulta gli esiti e verifica le squadrature</h3><p>Dall’archivio delle riconciliazioni apri il file di esito per esaminare le differenze di importo individuate dal modulo.</p></div></article>
-</div>
-</div>
+<section class="hvd-features" id="come-funziona" aria-labelledby="hvd-features-title" data-module-feature-tabs="">
+  <div class="wrap">
+    <div class="hvd-section-head">
+      <h2 id="hvd-features-title">Come lavora il confronto</h2>
+    </div>
+    <nav class="hvd-feature-nav" aria-label="Esplora le funzionalità">
+      <a href="#funzionalita-1" class="module-tag">Periodo e conto</a>
+      <a href="#funzionalita-2" class="module-tag">Metodo e file</a>
+      <a href="#funzionalita-3" class="module-tag">Esiti</a>
+    </nav>
+    <div class="module-motion-panels" data-feature-panels="">
+      <article class="module-motion-panel" id="funzionalita-1" aria-labelledby="funzionalita-1-title">
+        <figure class="module-motion-media" data-no-edit="">
+          <video id="funzionalita-1-animazione" data-feature-motion="" data-src="media/feature-1-motion.mp4" poster="media/feature-1-poster.webp" width="928" height="552" muted="" playsinline="" preload="none" aria-label="Nuova riconciliazione in Mentor con date di analisi, formato del tracciato e conto corrente selezionato.">Nuova riconciliazione in Mentor con date di analisi, formato del tracciato e conto corrente selezionato.</video>
+        </figure>
+        <div class="hvd-feature-copy">
+          <h3 id="funzionalita-1-title">Scegli il periodo e il conto da verificare</h3>
+          <p>Il confronto avviene in un intervallo di tempo definito, così controlli esattamente il flusso che ti interessa.</p>
+          <p>Prendi in esame il conto su cui devono quadrare le donazioni, senza mescolare movimenti diversi.</p>
+          <button class="module-motion-replay" type="button" data-feature-replay="" aria-controls="funzionalita-1-animazione" hidden="">Riproduci animazione</button>
+        </div>
+      </article>
+      <article class="module-motion-panel" id="funzionalita-2" aria-labelledby="funzionalita-2-title">
+        <figure class="module-motion-media" data-no-edit="">
+          <video id="funzionalita-2-animazione" data-feature-motion="" data-src="media/feature-2-motion.mp4" poster="media/feature-2-poster.webp" width="928" height="552" muted="" playsinline="" preload="none" aria-label="Modulo Mentor di riconciliazione con file movimenti_novembre.csv pronto per la verifica e filtro Carta di credito.">Modulo Mentor di riconciliazione con file movimenti_novembre.csv pronto per la verifica e filtro Carta di credito.</video>
+        </figure>
+        <div class="hvd-feature-copy">
+          <h3 id="funzionalita-2-title">Scegli il metodo di pagamento e il file da confrontare</h3>
+          <p>Carica il tracciato dei movimenti e seleziona il metodo di pagamento da confrontare, per isolare carte, SDD o altri canali.</p>
+          <button class="module-motion-replay" type="button" data-feature-replay="" aria-controls="funzionalita-2-animazione" hidden="">Riproduci animazione</button>
+        </div>
+      </article>
+      <article class="module-motion-panel" id="funzionalita-3" aria-labelledby="funzionalita-3-title">
+        <figure class="module-motion-media" data-no-edit="">
+          <video id="funzionalita-3-animazione" data-feature-motion="" data-src="media/feature-3-motion.mp4" poster="media/feature-3-poster.webp" width="928" height="552" muted="" playsinline="" preload="none" aria-label="Riconciliazione bancaria di novembre completata in Mentor, con link per aprire il file di esito o rielaborare il confronto.">Riconciliazione bancaria di novembre completata in Mentor, con link per aprire il file di esito o rielaborare il confronto.</video>
+        </figure>
+        <div class="hvd-feature-copy">
+          <h3 id="funzionalita-3-title">Consulta gli esiti e verifica le squadrature</h3>
+          <p>Dall’archivio delle riconciliazioni apri il file di esito per esaminare le differenze di importo individuate dal modulo.</p>
+          <button class="module-motion-replay" type="button" data-feature-replay="" aria-controls="funzionalita-3-animazione" hidden="">Riproduci animazione</button>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section class="hvd-benefits">
@@ -197,5 +222,5 @@
 <div class="wrap footer-grid"><p>© Direct Channel · Gruppo Mondadori</p><div class="footer-links"><a href="../../">Mentor CRM</a><a href="../">Moduli</a><a href="../../../mentor-integrazioni/">Integrazioni</a><a href="../../../direct-sense-business-intelligence/">DirectSense</a></div></div>
 </footer>
 <script defer src="../../../../../fundraising-shared/experience.js?v=92"></script>
-<script defer src="../module-features.js?v=2"></script><script defer src="../module-detail.js?v=1"></script></body>
+<script defer src="../module-detail.js?v=2"></script></body>
 </html>
