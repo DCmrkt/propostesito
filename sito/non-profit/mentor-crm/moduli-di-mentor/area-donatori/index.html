@@ -16,8 +16,8 @@
 <link rel="stylesheet" href="../../../../css/divisions.css?v=1"><link rel="canonical" href="./">
 <link rel="stylesheet" href="../module-content.css?v=1">
 <link rel="stylesheet" href="area-donatori.css?v=1">
-</head>
-<body class="hvd-page area-donatori-page" data-proposal="1">
+<link rel="stylesheet" href="../module-detail.css?v=1"></head>
+<body class="hvd-page area-donatori-page module-detail-page" data-proposal="1">
 
 <a class="skip-link" href="#contenuto">Vai al contenuto</a>
 <nav class="division-bar" aria-label="Divisioni"><div class="wrap"><a class="division-home" href="../../../../">Direct Channel <span aria-hidden="true">/</span> Le divisioni</a><div class="division-links"><a href="../../../../editoria/">Editoria</a><a href="../../../" aria-current="true">Fundraising</a></div></div></nav>
@@ -47,8 +47,12 @@
 <p class="lead">Uno spazio digitale che accorcia le distanze tra la tua organizzazione e i sostenitori. Un’area riservata, personalizzata e sempre accessibile, dove consultare le donazioni, gestire i propri dati e trovare contenuti dedicati.</p>
 <div class="dc-actions"><a class="dc-button" data-demo="Area Donatori" href="#contatti">Richiedi una demo <span aria-hidden="true">↗</span></a><a class="dc-button" href="#come-funziona">Scopri come funziona <span aria-hidden="true">↓</span></a></div>
 </div>
-<figure class="area-hero-screen" data-no-edit="">
-<img src="media/contenuti-personalizzati.webp" alt="Homepage dimostrativa dell’Area Donatori" width="1085" height="709" decoding="async" fetchpriority="high">
+<figure class="module-hero-motion" data-no-edit="">
+  <video width="1080" height="810" autoplay="" muted="" loop="" playsinline="" preload="metadata" poster="media/mentor-hero-poster.webp" data-module-hero="" aria-label="Area Donatori, anteprima dell’interfaccia" aria-describedby="module-hero-description">
+    <source src="media/mentor-hero-alpha.webm" type="video/webm"></source>
+    <source src="media/mentor-hero.mp4" type="video/mp4"></source>
+  </video>
+  <figcaption id="module-hero-description" class="dc-sr">La homepage dimostrativa dell’area riservata apre lo storico delle donazioni e gli attestati. Il cursore passa quindi ai dati personali e mette in evidenza i consensi.</figcaption>
 </figure>
 </div>
 </section>
@@ -56,10 +60,18 @@
 <section class="hvd-intro" aria-labelledby="hvd-intro-title">
 <div class="wrap">
 <div class="hvd-intro-frame">
-<h2 id="hvd-intro-title">Donor Care impeccabile, senza caricare di lavoro il tuo team</h2>
-<div class="hvd-intro-story">
-<p class="hvd-intro-lead">Arriva il periodo della dichiarazione dei redditi e le richieste di attestati di donazione si moltiplicano. Le email aumentano, il telefono squilla e il team Donor Care dedica ore ad attività ripetitive, sottraendo tempo alla cura dei sostenitori e alla raccolta fondi.</p>
-<p>Ma le richieste non riguardano solo gli attestati: c’è chi vuole aggiornare i propri dati, modificare una donazione regolare o ricevere informazioni sul progetto che sostiene.</p>
+<div class="module-intro-overview">
+  <figure class="module-intro-art" data-no-edit="" style="--module-art-shape:50% 50% 24% 24%">
+    <svg viewbox="0 0 45 45" fill="none" aria-hidden="true" focusable="false">
+      <path d="M9 29v-4a7 7 0 0 1 7-7h4a7 7 0 0 1 7 7v4M18 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM31 13h8v15h-9m4-10h2m-2 4h2M6 32h35"></path>
+    </svg>
+    <figcaption>Donazioni, attestati e dati personali in uno spazio riservato</figcaption>
+  </figure>
+  <div class="hvd-intro-story">
+    <h2 id="hvd-intro-title">Donor Care impeccabile, senza caricare di lavoro il tuo team</h2>
+    <p class="hvd-intro-lead">Arriva il periodo della dichiarazione dei redditi e le richieste di attestati di donazione si moltiplicano. Le email aumentano, il telefono squilla e il team Donor Care dedica ore ad attività ripetitive, sottraendo tempo alla cura dei sostenitori e alla raccolta fondi.</p>
+    <p>Ma le richieste non riguardano solo gli attestati: c’è chi vuole aggiornare i propri dati, modificare una donazione regolare o ricevere informazioni sul progetto che sostiene.</p>
+  </div>
 </div>
 <div class="hvd-intro-method">
 <p class="hvd-intro-method-label">Con l’Area Donatori di Mentor:</p>
@@ -77,25 +89,25 @@
 </div>
 </section>
 
-<section class="hvd-features" id="come-funziona" aria-labelledby="hvd-features-title">
+<section class="hvd-features" id="come-funziona" aria-labelledby="hvd-features-title" data-auto-advance="">
 <div class="wrap">
 <div class="hvd-section-head">
 <h2 id="hvd-features-title">Come funziona il modulo Area Donatori</h2>
 <p>Un nuovo modo di stare vicino ai tuoi sostenitori e liberare tempo per le attività strategiche.</p>
 </div>
-<nav class="hvd-feature-nav" aria-label="Esplora le funzionalità">
-<a class="module-tag" href="#donazioni">Gestione donazioni</a>
-<a class="module-tag" href="#attestati">Storico e attestati</a>
-<a class="module-tag" href="#personalizzazione">Personalizzazione</a>
-<a class="module-tag" href="#automazione">Dati e automazione</a>
-</nav>
+<div class="module-feature-controls">
+  <nav class="hvd-feature-nav" aria-label="Esplora le funzionalità">
+    <a class="module-tag" href="#donazioni">Gestione donazioni</a>
+    <a class="module-tag" href="#attestati">Storico e attestati</a>
+    <a class="module-tag" href="#personalizzazione">Personalizzazione</a>
+    <a class="module-tag" href="#automazione">Dati e automazione</a>
+  </nav>
+  <button class="module-feature-rotation" type="button" data-feature-rotation="" aria-label="Rotazione automatica delle funzionalità" aria-pressed="true" hidden=""></button>
+</div>
 <p class="hvd-slider-hint dc-sr" id="hvd-slider-hint" data-no-edit="">Seleziona una funzionalità o scorri orizzontalmente per esplorarle tutte.</p>
 <div class="hvd-feature-list" role="region" aria-label="Le quattro funzionalità di Area Donatori" aria-describedby="hvd-slider-hint" tabindex="0">
 <article class="hvd-feature-row" id="donazioni" aria-labelledby="donazioni-title" tabindex="-1">
-<figure class="area-feature-screen" data-no-edit="">
-<img src="media/gestione-donazioni.webp" alt="Modulo per scegliere l’importo e il metodo di pagamento di una donazione singola" width="685" height="509" loading="eager" fetchpriority="low" decoding="async">
-</figure>
-<div class="hvd-feature-copy">
+<figure class="module-feature-shot" data-no-edit=""><img src="media/feature-1.webp" alt="Scelta dell’importo e del metodo di pagamento per una donazione singola" width="685" height="509" decoding="async" loading="lazy"><img src="media/feature-1-detail.webp" alt="" width="596" height="226" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy">
 <h3 id="donazioni-title">Gestisci le donazioni senza passaggi manuali</h3>
 <p>Dalla propria area riservata, il sostenitore può effettuare una donazione singola con carta di credito, attivare una donazione regolare tramite IBAN, modificarne l’importo o il metodo di pagamento e aggiungere un contributo extra.</p>
 <p>Ogni operazione viene registrata in tempo reale in Mentor, senza richiedere aggiornamenti manuali da parte del team.</p>
@@ -103,10 +115,7 @@
 </div>
 </article>
 <article class="hvd-feature-row" id="attestati" aria-labelledby="attestati-title" tabindex="-1">
-<figure class="area-feature-screen" data-no-edit="">
-<img src="media/storico-e-attestati.webp" alt="Storico delle donazioni e attestati suddivisi per anno nell’area riservata" width="965" height="538" loading="eager" fetchpriority="low" decoding="async">
-</figure>
-<div class="hvd-feature-copy">
+<figure class="module-feature-shot" data-no-edit=""><img src="media/feature-2.webp" alt="Storico e attestati di donazione consultabili per anno" width="965" height="538" decoding="async" loading="lazy"><img src="media/feature-2-detail.webp" alt="" width="447" height="303" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy">
 <h3 id="attestati-title">Offri trasparenza e servizi immediati</h3>
 <p>Attestati di donazione, ricevute e storico dei contributi sono sempre a disposizione dei sostenitori, che possono consultarli e scaricarli in autonomia.</p>
 <p>Per ogni donazione sono disponibili le informazioni principali, come data, importo e metodo di pagamento. Un servizio utile durante tutto l’anno, soprattutto nei periodi in cui aumentano le richieste di documentazione fiscale.</p>
@@ -114,10 +123,7 @@
 </div>
 </article>
 <article class="hvd-feature-row" id="personalizzazione" aria-labelledby="personalizzazione-title" tabindex="-1">
-<figure class="area-feature-screen" data-no-edit="">
-<img src="media/contenuti-personalizzati.webp" alt="Homepage dimostrativa dell’area riservata con banner, riepilogo delle donazioni e contatto Donor Care" width="1085" height="709" loading="eager" decoding="async">
-</figure>
-<div class="hvd-feature-copy">
+<figure class="module-feature-shot" data-no-edit=""><img src="media/feature-3.webp" alt="Riepilogo di donazioni e attestati nella homepage dimostrativa" width="1085" height="709" decoding="async" loading="lazy"><img src="media/feature-3-detail.webp" alt="" width="455" height="269" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy">
 <h3 id="personalizzazione-title">Personalizza l’esperienza di ogni sostenitore</h3>
 <p>Contenuti, eventi e proposte di donazione possono essere personalizzati in base al profilo e al percorso di ogni sostenitore.</p>
 <p>L’area riservata mostra messaggi, campagne e call to action pertinenti, con un’interfaccia personalizzabile con il logo e i colori della tua organizzazione, dalla pagina di accesso ai banner, fino ai referenti di contatto.</p>
@@ -126,10 +132,7 @@
 </div>
 </article>
 <article class="hvd-feature-row" id="automazione" aria-labelledby="automazione-title" tabindex="-1">
-<figure class="area-feature-screen" data-no-edit="">
-<img src="media/consensi-privacy.webp" alt="Interfaccia per aggiornare i consensi privacy nell’area riservata" width="722" height="456" loading="eager" fetchpriority="low" decoding="async">
-</figure>
-<div class="hvd-feature-copy">
+<figure class="module-feature-shot" data-no-edit=""><img src="media/feature-4.webp" alt="Impostazioni dei consensi privacy nell’area riservata" width="722" height="456" decoding="async" loading="lazy"><img src="media/feature-4-detail.webp" alt="" width="366" height="296" decoding="async" loading="lazy" class="module-feature-detail"></figure><div class="hvd-feature-copy">
 <h3 id="automazione-title">Automatizza i flussi e mantieni aggiornate le informazioni</h3>
 <p>Ogni modifica ai dati personali, ai consensi privacy e alle preferenze di contatto viene registrata in tempo reale in Mentor, senza passaggi manuali.</p>
 <p>Con l’integrazione di <a href="../mentor-automation/">Mentor Automation</a>, le azioni dei sostenitori possono inoltre attivare email personalizzate, come messaggi di benvenuto, conferme e ringraziamenti, oltre a notifiche e attività operative per il team.</p>
@@ -179,23 +182,30 @@
 </section>
 
 <section class="module-faq" id="domande-frequenti" aria-labelledby="module-faq-title">
-<div class="wrap">
-<div class="hvd-section-head"><h2 id="module-faq-title">Domande frequenti</h2></div>
-<details class="module-faq-item">
-<summary>L’Area Donatori si può personalizzare con la grafica dell’organizzazione?</summary>
-<div class="module-faq-answer"><p>Sì. L’Area Donatori di Mentor CRM può essere personalizzata con il logo e i colori dell’organizzazione, dalla pagina di accesso ai banner delle campagne. Anche contenuti e riferimenti di contatto possono essere adattati ai diversi profili di sostenitori.</p></div>
-</details>
-<details class="module-faq-item">
-<summary>Come accede il donatore la prima volta?</summary>
-<div class="module-faq-answer"><p>Al primo accesso, il donatore utilizza il proprio codice donatore e l’indirizzo email per creare una password personale. L’area riservata è accessibile da computer, tablet e smartphone.</p></div>
-</details>
-<details class="module-faq-item module-faq-pending">
-<summary>Domanda in preparazione</summary>
-<div class="module-faq-answer"><p>Risposta in attesa di conferma.</p></div>
-</details>
-</div>
+  <div class="wrap">
+    <div class="hvd-section-head">
+      <h2 id="module-faq-title">Domande frequenti</h2>
+    </div>
+    <details class="module-faq-item">
+      <summary>L’Area Donatori si può personalizzare con la grafica dell’organizzazione?</summary>
+      <div class="module-faq-answer">
+        <p>Sì. L’Area Donatori di Mentor CRM può essere personalizzata con il logo e i colori dell’organizzazione, dalla pagina di accesso ai banner delle campagne. Anche contenuti e riferimenti di contatto possono essere adattati ai diversi profili di sostenitori.</p>
+      </div>
+    </details>
+    <details class="module-faq-item">
+      <summary>Come accede il donatore la prima volta?</summary>
+      <div class="module-faq-answer">
+        <p>Al primo accesso, il donatore utilizza il proprio codice donatore e l’indirizzo email per creare una password personale. L’area riservata è accessibile da computer, tablet e smartphone.</p>
+      </div>
+    </details>
+    <details class="module-faq-item module-faq-pending">
+      <summary>Domanda in preparazione</summary>
+      <div class="module-faq-answer">
+        <p>Risposta in attesa di conferma.</p>
+      </div>
+    </details>
+  </div>
 </section>
-
 <nav aria-label="Scegli un modulo di Mentor" class="module-switcher" data-module-nav="">
 <div class="wrap">
 <p>Scopri i moduli di Mentor</p>
@@ -249,6 +259,6 @@
 <div class="wrap footer-grid"><p>© Direct Channel · Gruppo Mondadori</p><div class="footer-links"><a href="../../">Mentor CRM</a><a href="../">Moduli</a><a href="../../../mentor-integrazioni/">Integrazioni</a><a href="../../../direct-sense-business-intelligence/">DirectSense</a></div></div>
 </footer>
 <script defer src="../../../../../fundraising-shared/experience.js?v=92"></script>
-<script defer src="../module-features.js?v=1"></script>
-</body>
+<script defer src="../module-features.js?v=2"></script>
+<script defer src="../module-detail.js?v=1"></script></body>
 </html>
