@@ -283,15 +283,15 @@
 }
 
 .automation-rotation {
+  position: relative;
+  min-width: 44px;
   min-height: 44px;
-  padding: 8px 12px;
-  border: 0;
+  margin-inline-start: auto;
+  padding: 0;
+  border: 1px solid #c5e1e4;
   border-radius: 999px;
   background: transparent;
   color: var(--hvd-coral-dark);
-  font: inherit;
-  font-size: .82rem;
-  font-weight: 700;
   cursor: pointer;
 }
 
@@ -302,17 +302,22 @@
 
 .automation-rotation::before {
   content: "";
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin-right: 8px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  vertical-align: .13em;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 14px;
+  border-inline: 3px solid currentColor;
+  transform: translate(-50%, -50%);
 }
 
-.automation-rotation[aria-pressed="true"]::before {
-  background: currentColor;
+.automation-rotation[aria-pressed="false"]::before {
+  width: 0;
+  height: 0;
+  margin-left: 1px;
+  border: solid transparent;
+  border-width: 7px 0 7px 11px;
+  border-left-color: currentColor;
 }
 
 .automation-feature-workspace {
