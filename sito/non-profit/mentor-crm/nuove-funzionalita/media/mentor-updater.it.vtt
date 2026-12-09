@@ -390,133 +390,224 @@ Destinazione, verificate che Centro
 Beneficiario riporti Generico.
 
 83
-00:05:39.833 --> 00:05:44.433
+00:05:39.833 --> 00:05:43.367
+Nel secondo esempio modifichiamo la
+professione di un’anagrafica estratta
+
+84
+00:05:43.400 --> 00:05:47.500
+con Query Builder. Aprite la scheda
+dell’anagrafica interessata.
+
+85
+00:05:48.233 --> 00:05:51.767
+Prima della modifica, il campo Professione
+riporta Lavoratore autonomo.
+
+86
+00:05:52.500 --> 00:05:57.600
+In Query Builder create una query per le
+Anagrafiche. Impostate il filtro
+
+87
+00:05:57.667 --> 00:06:02.267
+Codice con i codici interessati e
+selezionate Esegui Query.
+
+88
+00:06:03.000 --> 00:06:06.600
+Nel risultato della selezione, controllate
+il numero di Anagrafiche e
+
+89
+00:06:06.633 --> 00:06:10.067
+scegliete Aggiorna Massivamente
+nell’elenco delle funzioni.
+
+90
+00:06:10.800 --> 00:06:15.200
+L’Updater mostra il riepilogo delle
+dimensioni estratte. Nell’esempio c’è
+
+91
+00:06:15.233 --> 00:06:16.467
+una sola anagrafica.
+
+92
+00:06:17.200 --> 00:06:22.300
+Selezionate Anagrafiche come dimensione e
+Professione come campo. Scegliete
+
+93
+00:06:22.367 --> 00:06:25.567
+Libero professionista e aggiungete il
+valore alla griglia.
+
+94
+00:06:26.300 --> 00:06:30.733
+Controllate che in griglia ci siano
+Professione e Libero professionista. Poi
+
+95
+00:06:30.867 --> 00:06:34.367
+selezionate Aggiorna dati e confermate.
+
+96
+00:06:35.133 --> 00:06:38.367
+Tornate sulla scheda della stessa
+anagrafica. Ora il campo Professione
+
+97
+00:06:38.400 --> 00:06:40.300
+riporta Libero professionista.
+
+98
+00:06:43.100 --> 00:06:47.700
 Vediamo ora un aggiornamento da file. In
 Excel, mettete nella prima colonna
 
-84
-00:05:44.667 --> 00:05:48.667
+99
+00:06:47.933 --> 00:06:51.933
 il codice anagrafico e nella seconda il
 nuovo valore della campagna di
 
-85
-00:05:48.700 --> 00:05:49.967
+100
+00:06:51.967 --> 00:06:53.233
 entrata.
 
-86
-00:05:50.700 --> 00:05:55.267
-Prima di aggiornare, fate una verifica a
-campione. Aprite il Dettaglio
+101
+00:06:53.967 --> 00:06:57.633
+Prima di aggiornare, aprite il Dettaglio
+nominativo dell’anagrafica indicata
 
-87
-00:05:55.300 --> 00:05:59.067
-nominativo di una delle anagrafiche e
-controllate la Campagna di entrata già
+102
+00:06:57.667 --> 00:07:00.733
+nel file e controllate la Campagna di
+entrata attuale.
 
-88
-00:05:59.133 --> 00:06:00.467
-presente.
-
-89
-00:06:01.200 --> 00:06:04.367
+103
+00:07:01.500 --> 00:07:04.667
 Dal menu laterale aprite l’Updater e
 selezionate File.
 
-90
-00:06:05.100 --> 00:06:08.767
+104
+00:07:05.400 --> 00:07:09.067
 Caricate il file che avete preparato e
 controllate il numero di righe
 
-91
-00:06:08.800 --> 00:06:11.467
+105
+00:07:09.100 --> 00:07:11.767
 valide. Nell’esempio è una.
 
-92
-00:06:12.200 --> 00:06:17.700
+106
+00:07:12.500 --> 00:07:18.000
 Scegliete Anagrafiche come dimensione e
 Campagna di entrata come campo. Per
 
-93
-00:06:17.733 --> 00:06:23.033
+107
+00:07:18.033 --> 00:07:23.333
 questa dimensione, la prima colonna deve
 contenere il Codice Anagrafico.
 
-94
-00:06:23.767 --> 00:06:27.800
-Quando file, dimensione e campo sono
-corretti, premete Aggiorna dati e
+108
+00:07:24.067 --> 00:07:28.600
+Controllate il file, la dimensione e il
+campo. Poi selezionate Aggiorna
 
-95
-00:06:27.833 --> 00:06:30.000
-leggete la conferma prima di procedere.
+109
+00:07:28.633 --> 00:07:29.300
+dati.
 
-96
-00:06:32.767 --> 00:06:37.700
+110
+00:07:30.067 --> 00:07:34.100
+Leggete le avvertenze. Se i dati sono
+corretti, selezionate Procedi con
+
+111
+00:07:34.133 --> 00:07:36.167
+l’aggiornamento.
+
+112
+00:07:36.900 --> 00:07:40.800
+Dopo la conferma, riaprite la stessa
+scheda. In Campagna di entrata
+
+113
+00:07:40.833 --> 00:07:44.367
+verificate che compaia il codice impostato
+nel file, quello della Campagna
+
+114
+00:07:44.400 --> 00:07:46.033
+generica 2026.
+
+115
+00:07:48.833 --> 00:07:53.767
 Posso annullare un aggiornamento? No,
 l'operazione è irreversibile. Il
 
-97
-00:06:37.700 --> 00:06:41.267
+116
+00:07:53.767 --> 00:07:57.333
 ripristino dei dati originali è possibile
 solo con un intervento dedicato,
 
-98
-00:06:41.267 --> 00:06:42.533
+117
+00:07:57.333 --> 00:07:58.600
 che ha costi aggiuntivi.
 
-99
-00:06:42.933 --> 00:06:47.567
+118
+00:07:59.000 --> 00:08:03.633
 Perché il pulsante "Aggiungi" è grigio?
 Manca il campo, manca il valore
 
-100
-00:06:47.567 --> 00:06:51.233
+119
+00:08:03.633 --> 00:08:07.300
 oppure il valore non è nel formato giusto.
 Controllate il messaggio sotto la
 
-101
-00:06:51.233 --> 00:06:51.933
+120
+00:08:07.300 --> 00:08:08.000
 casella.
 
-102
-00:06:53.500 --> 00:06:58.433
+121
+00:08:09.567 --> 00:08:14.500
 Un campo è andato in errore: devo rifare
 tutto? No. Gli altri campi sono
 
-103
-00:06:58.433 --> 00:07:02.433
+122
+00:08:14.500 --> 00:08:18.500
 stati aggiornati comunque. Riaprite
 l'Updater e ripetete solo il campo in
 
-104
-00:07:02.433 --> 00:07:03.033
+123
+00:08:18.500 --> 00:08:19.100
 errore.
 
-105
-00:07:03.400 --> 00:07:08.300
+124
+00:08:19.467 --> 00:08:24.367
 Che separatore uso per i decimali? La
 virgola, come in Excel italiano: 12,50.
 
-106
-00:07:08.800 --> 00:07:11.900
+125
+00:08:24.867 --> 00:08:27.967
 Perché dalla ricerca campagne non posso
 usare Query Builder o File?
 
-107
-00:07:12.200 --> 00:07:16.967
+126
+00:08:28.267 --> 00:08:33.033
 Arriveranno con un prossimo rilascio. Per
 ora usate la voce Updater nel menu.
 
-108
-00:07:17.233 --> 00:07:21.600
+127
+00:08:33.300 --> 00:08:37.667
 Si sa chi ha fatto un aggiornamento? Sì.
 Ogni operazione viene registrata con
 
-109
-00:07:21.600 --> 00:07:25.367
+128
+00:08:37.667 --> 00:08:41.433
 il nome dell'utente e sugli elementi
 vengono aggiornati data e utente di ultima
 
-110
-00:07:25.367 --> 00:07:26.133
+129
+00:08:41.433 --> 00:08:42.200
 modifica.
