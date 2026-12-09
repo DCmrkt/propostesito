@@ -229,10 +229,6 @@
   flex: 0 0 clamp(114px, 12vw, 164px);
   aspect-ratio: 1;
   min-height: 0;
-  padding: clamp(13px, 1.4vw, 21px);
-  border: 1px solid color-mix(in srgb, var(--hvd-coral) 22%, white);
-  border-radius: 50%;
-  background: white;
 }
 
 .editoria-page .dc-client-list li::after {
