@@ -332,7 +332,11 @@
 .ed-context-link a,
 .ed-detail-card a { color: var(--hvd-coral-dark); font-weight: 750; }
 
-.ed-related-links .hvd-section-head { margin-bottom: 22px; }
+.ed-related-links .hvd-section-head {
+  margin: 0 auto 22px;
+  text-align: center;
+}
+.ed-related-links .ed-jump-links { justify-content: center; }
 .ed-related-links h2 { font-size: clamp(1.55rem, 2.8vw, 2.45rem); }
 
 .ed-cta {
@@ -424,6 +428,12 @@
 
 .editoria-page .dc-clients {
   border-block: 0;
+  background-color: var(--hvd-blush);
+  background-color: color-mix(in srgb, var(--hvd-blush) 88%, var(--hvd-coral));
+}
+
+.editoria-page .dc-client-list li {
+  background-color: var(--hvd-blush);
 }
 
 .editoria-page .dc-home-contact-intro h2 {
