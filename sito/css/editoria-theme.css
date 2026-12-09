@@ -421,3 +421,11 @@
   .editoria-page .ed-service-card:hover,
   .editoria-page .dc-button:hover { transform: none; }
 }
+
+.editoria-page .dc-clients {
+  border-block: 0;
+}
+
+.editoria-page .dc-home-contact-intro h2 {
+  letter-spacing: -.03em;
+}

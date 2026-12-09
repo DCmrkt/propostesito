@@ -1,0 +1,96 @@
+{
+  "source": "https://www.directchannel.it/abbonamenti-periodici-e-quotidiani/",
+  "retrieved": "2026-12-09",
+  "clients": [
+    {
+      "name": "Casa Editrice Universo",
+      "file": "logo-casa-ed-universo.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-casa-ed-universo.png"
+    },
+    {
+      "name": "Condé Nast",
+      "file": "logo-conde-nast.svg",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-conde-nast.svg"
+    },
+    {
+      "name": "Conti Editore",
+      "file": "logo-conti-editore.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-conti-editore.png"
+    },
+    {
+      "name": "Editoriale Domus",
+      "file": "logo-editoriale-domus.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-editoriale-domus.png"
+    },
+    {
+      "name": "Gazzetta del Sud",
+      "file": "logo-gazzetta-del-sud.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-gazzetta-del-sud.png"
+    },
+    {
+      "name": "GEDI Gruppo Editoriale",
+      "file": "logo-gedi.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-gedi.png"
+    },
+    {
+      "name": "Giunti Editore",
+      "file": "logo-giunti.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-giunti.png"
+    },
+    {
+      "name": "Gruppo Editoriale San Paolo",
+      "file": "logo-san-paolo.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-san-paolo.png"
+    },
+    {
+      "name": "Gruppo Mondadori",
+      "file": "logo-gruppo-mondadori.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-gruppo-mondadori.png"
+    },
+    {
+      "name": "Hearst Italia",
+      "file": "logo-hearst.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-hearst.png"
+    },
+    {
+      "name": "Il Giornale",
+      "file": "logo-il-giornale.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-il-giornale.png"
+    },
+    {
+      "name": "Internazionale",
+      "file": "logo-internazionale.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-internazionale.png"
+    },
+    {
+      "name": "La Verità",
+      "file": "logo-la-verita.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-la-verita.png"
+    },
+    {
+      "name": "RBA Italia",
+      "file": "logo-rba.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-rba.png"
+    },
+    {
+      "name": "RCS Mediagroup",
+      "file": "logo-rcs.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-rcs.png"
+    },
+    {
+      "name": "Stile Italia Edizioni",
+      "file": "logo-stile-italia-edizioni.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-stile-italia-edizioni.png"
+    },
+    {
+      "name": "Panini",
+      "file": "logo-panini.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-panini.png"
+    },
+    {
+      "name": "Vorwerk",
+      "file": "logo-vorverk.png",
+      "source": "https://www.directchannel.it/wp-content/uploads/2023/01/logo-vorverk.png"
+    }
+  ]
+}

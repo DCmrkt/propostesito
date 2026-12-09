@@ -69,6 +69,20 @@ class Routes(unittest.TestCase):
                     self.assertEqual(parse(path).headings, 1)
                     self.assertGreater(len(re.sub('<[^>]+>', '', path.read_text(encoding='utf-8'))), 1600)
 
+    def test_editoria_service_pages_show_publishers_and_andreas_contact_form(self):
+        logos = {p.name for p in (ROOT / 'assets/clienti-editoria').glob('logo-*')}
+        self.assertEqual(len(logos), 18)
+        for slug in ('', *EDITORIA):
+            with self.subTest(slug=slug):
+                page = parse(ROOT / 'sito/editoria' / slug / 'index.html')
+                shown = [Path(urlsplit(link).path).name for link in page.links if '/clienti-editoria/' in link]
+                self.assertCountEqual(shown, logos)
+                self.assertIn('dc-client-list', page.ids)
+                self.assertIn('dc-dialog-title', page.ids)
+                self.assertIn('dc-contact-title', page.ids)
+                self.assertTrue(any(link.endswith('/andrea-rocchia.jpg') for link in page.links))
+                self.assertIn('https://www.directchannel.it/abbonamenti-periodici-e-quotidiani/#wpcf7-f1939-p60-o1', page.links)
+
     def test_consolidated_editoria_urls_have_a_canonical_destination(self):
         for old, (new, fragment) in EDITORIA_REDIRECTS.items():
             with self.subTest(old=old):

@@ -9,7 +9,7 @@ Proposta statica multipagina in HTML, CSS e JavaScript. La home comune presenta 
 - `/sito/non-profit/` — divisione Fundraising, con Mentor CRM, moduli, integrazioni, ecosistema, DirectSense e analisi predittive.
 - I vecchi indirizzi reindirizzano alle nuove pagine conservando parametri e ancore.
 
-La navigazione tra le divisioni e i contenuti Editoria sono disponibili anche senza JavaScript. La divisione Fundraising include una mappa interattiva, un carosello clienti e una richiesta demo dimostrativa. I contatti Editoria aprono il sito ufficiale.
+La navigazione tra le divisioni e i contenuti Editoria sono disponibili anche senza JavaScript. La divisione Fundraising include una mappa interattiva, un carosello clienti e una richiesta demo dimostrativa. Le pagine Editoria presentano i clienti del settore e il modulo dimostrativo di Andrea Rocchia, con un collegamento al suo modulo sul sito ufficiale.
 
 Testi dei servizi e dati numerici dalla proposta «Riorganizzazione sito Direct Channel».
 

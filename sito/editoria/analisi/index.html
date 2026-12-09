@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="../../../fundraising-shared/experience.css?v=47">
   <link rel="stylesheet" href="../../css/divisions.css?v=1">
   <link rel="stylesheet" href="../../css/editoria.css?v=2">
-  <link rel="stylesheet" href="../../css/editoria-theme.css?v=4">
+  <link rel="stylesheet" href="../../css/editoria-theme.css?v=20261209">
   <link rel="canonical" href="./">
 </head>
 <body class="editoria-page hvd-page" data-ed-color="mint">
@@ -37,7 +37,7 @@
         <a href="../#soluzioni">Le soluzioni</a>
         <a href="../direct-reader/">Direct Reader</a>
         <a href="../abbonamenti-b2b/">Grandi clienti</a>
-        <a href="#contatti">Parliamone insieme</a>
+        <a href="#contatti" data-demo>Parliamone insieme</a>
       </nav>
     </div>
   </header>
@@ -50,7 +50,7 @@
           <p class="lead">Analizziamo i comportamenti d’acquisto per progettare piani marketing su misura, dall’acquisizione alla fidelizzazione e al rinnovo.</p>
           <div class="dc-actions">
             <a class="dc-button" href="#approfondimento">Esplora il servizio <span aria-hidden="true">↓</span></a>
-            <a class="dc-button secondary" href="#contatti">Parliamone insieme <span aria-hidden="true">↗</span></a>
+            <a class="dc-button secondary" href="#contatti" data-demo>Parliamone insieme <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="ed-hero-art" aria-hidden="true">
@@ -69,6 +69,31 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="dc-section dc-clients" aria-labelledby="dc-client-title" aria-roledescription="carosello" data-carousel data-enhancement="clients">
+      <div class="dc-wrap">
+        <div class="dc-heading-row"><h2 id="dc-client-title">I nostri clienti nell’editoria</h2></div>
+        <ul class="dc-client-list" id="dc-client-list" aria-label="18 clienti dell’editoria" tabindex="0">
+          <li><img src="../../../assets/clienti-editoria/logo-casa-ed-universo.png" alt="Casa Editrice Universo" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-conde-nast.svg" alt="Condé Nast" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-conti-editore.png" alt="Conti Editore" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-editoriale-domus.png" alt="Editoriale Domus" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-gazzetta-del-sud.png" alt="Gazzetta del Sud" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-gedi.png" alt="GEDI Gruppo Editoriale" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-giunti.png" alt="Giunti Editore" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-san-paolo.png" alt="Gruppo Editoriale San Paolo" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-gruppo-mondadori.png" alt="Gruppo Mondadori" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-hearst.png" alt="Hearst Italia" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-il-giornale.png" alt="Il Giornale" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-internazionale.png" alt="Internazionale" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-la-verita.png" alt="La Verità" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-rba.png" alt="RBA Italia" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-rcs.png" alt="RCS Mediagroup" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-stile-italia-edizioni.png" alt="Stile Italia Edizioni" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-panini.png" alt="Panini" width="160" height="80" loading="lazy" decoding="async"></li>
+          <li><img src="../../../assets/clienti-editoria/logo-vorverk.png" alt="Vorwerk" width="160" height="80" loading="lazy" decoding="async"></li>
+        </ul>
       </div>
     </section>
     <section class="ed-detail" id="approfondimento" aria-labelledby="ed-detail-title">
@@ -115,15 +140,34 @@
         </nav>
       </div>
     </section>
-    <section class="hvd-cta ed-cta" id="contatti" aria-labelledby="ed-contact-title">
-      <div class="wrap">
-        <div>
-          <h2 id="ed-contact-title">Partiamo dal tuo progetto editoriale</h2>
-          <p>Raccontaci la tua offerta e i tuoi obiettivi. Vediamo insieme come sviluppare il tuo servizio in abbonamento.</p>
+    <section aria-labelledby="dc-contact-title" class="dc-form-section dc-home-contact" data-enhancement="contact" id="contatti">
+      <div class="dc-wrap">
+        <div class="dc-home-contact-card">
+          <header class="dc-home-contact-intro">
+            <div class="dc-home-contact-intro-copy">
+              <h2 id="dc-contact-title" tabindex="-1">Raccontaci cosa vuoi <span class="hl hl--marker">semplificare</span>.</h2>
+              <p>Quali servizi vorresti offrire ai tuoi lettori? Ne parliamo insieme in un primo confronto.</p>
+              <p>Ciao, sono <strong>Andrea Rocchia</strong>, Responsabile Marketing Abbonamenti, sarò felice di rispondere a tutte le tue domande.</p>
+            </div>
+            <figure class="dc-home-contact-photo">
+              <img alt="Andrea Rocchia, Responsabile Marketing Abbonamenti" height="210" loading="lazy" src="../../../assets/andrea-rocchia.jpg" width="210"/>
+            </figure>
+          </header>
+          <form action="#contatti" aria-describedby="dc-preview-note" aria-label="Richiedi una consulenza" class="dc-form dc-form-lite" method="post">
+            <div class="dc-field-pair">
+              <label for="dc-org">Nome azienda *<input autocomplete="organization" id="dc-org" maxlength="160" name="organizzazione" required=""/></label>
+              <label for="dc-email">Email *<input autocomplete="email" id="dc-email" maxlength="254" name="email" required="" type="email"/></label>
+            </div>
+            <label for="dc-message">La tua esigenza <span>Facoltativo</span><textarea id="dc-message" maxlength="3000" name="messaggio" placeholder="Quale processo vorresti semplificare?" rows="2"></textarea></label>
+            <div class="dc-home-contact-actions">
+              <label class="dc-consent" for="dc-privacy"><input id="dc-privacy" name="privacy" required="" type="checkbox"/><span>Ho letto l’<a href="https://www.directchannel.it/privacy-policy/" rel="noopener" target="_blank">informativa sulla privacy</a>. *</span></label>
+              <button class="dc-button" disabled="" type="submit">Richiedi una consulenza <span aria-hidden="true">↗</span></button>
+            </div>
+            <p class="dc-preview-note" id="dc-preview-note">Proposta dimostrativa: il pulsante apre un riepilogo e non invia i dati. Campi con * obbligatori.</p><noscript><p><a href="https://www.directchannel.it/abbonamenti-periodici-e-quotidiani/#wpcf7-f1939-p60-o1">Contatta Andrea sul sito ufficiale</a>.</p></noscript><p aria-live="polite" class="dc-form-status" role="status"></p></form>
         </div>
-        <a class="dc-button" href="https://www.directchannel.it/contattaci/" target="_blank" rel="noopener">Contatta Direct Channel <span aria-hidden="true">↗</span></a>
       </div>
     </section>
+    <dialog aria-describedby="dc-dialog-description" aria-labelledby="dc-dialog-title" class="dc-dialog" data-enhancement="dialog"><button aria-label="Chiudi anteprima" autofocus="" class="dc-control dc-dialog-close" data-close="" type="button">×</button><h2 id="dc-dialog-title">La tua richiesta, in anteprima.</h2><p id="dc-dialog-description">Questo è un sito dimostrativo. Nessun dato è stato inviato o salvato. Ecco il riepilogo del percorso che hai scelto.</p><dl></dl><a class="dc-button secondary" href="https://www.directchannel.it/abbonamenti-periodici-e-quotidiani/#wpcf7-f1939-p60-o1" rel="noopener" target="_blank">Contatta Andrea sul sito ufficiale ↗</a></dialog>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-grid">
@@ -136,5 +180,6 @@
     </div>
   </footer>
   <script defer src="../../js/site.js?v=2"></script>
+  <script defer src="../../../fundraising-shared/experience.js?v=20261209"></script>
 </body>
 </html>
