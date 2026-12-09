@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+  <defs>
+    <filter id="shadow" x="-30%" y="-35%" width="165%" height="185%">
+      <feDropShadow dx="1" dy="7" stdDeviation="7" flood-color="#502238" flood-opacity=".20"/>
+    </filter>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#fff" opacity=".45"/>
+    </pattern>
+  </defs>
+  <g transform="translate(152 43) rotate(-13 110 127)" filter="url(#shadow)">
+    <rect x="-7" y="5" width="189" height="250" rx="4" fill="#a63758"/>
+    <rect x="-2" y="3" width="188" height="249" rx="3" fill="#f1d7af"/>
+    <rect width="189" height="247" rx="3" fill="#fdf9f1"/>
+    <path d="M13 21h162M14 47h161" stroke="#9b2848" stroke-width="3"/>
+    <text x="13" y="42" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#86324d">MAGAZINE</text>
+    <path d="M15 61h158v129H15z" fill="#cf7385"/>
+    <path d="M15 166c41-68 75-105 138-105h20v83c-44 2-64 23-98 46H15Z" fill="#eac291"/>
+    <path d="M31 190c48-55 82-81 142-88v80c-28 1-43 4-59 8Z" fill="#963853"/>
+    <path d="M75 190c46-39 65-48 98-50v50Z" fill="url(#dots)"/>
+    <path d="M14 205h86m-86 7h65m-65 14h128" stroke="#a27e7a" stroke-width="3"/>
+  </g>
+  <g transform="translate(82 157) rotate(4 96 82)" filter="url(#shadow)" stroke-linejoin="round">
+    <path d="M18 45h164v109c0 3-2 5-5 5H23c-3 0-5-2-5-5Z" fill="#f3cf8f"/>
+    <path d="M18 47h164v19H18z" fill="#e6b76e"/>
+    <rect x="9" y="33" width="182" height="24" rx="5" fill="#f6deab"/>
+    <path d="M89 33h22v126H89z" fill="#b34461"/>
+    <path d="M100 34c-35-1-57-11-46-27 8-11 34 3 46 27Zm0 0c8-26 20-42 33-37 18 7 6 29-33 37Z" fill="none" stroke="#b34461" stroke-width="9"/>
+  </g>
+  <g transform="translate(305 190) rotate(12 77 50)" filter="url(#shadow)">
+    <rect width="158" height="100" rx="13" fill="#85233f"/>
+    <path d="M99 100c26-42 36-51 59-66v66Z" fill="#b54865"/>
+    <circle cx="105" cy="27" r="12" fill="#f3d9a1"/><circle cx="119" cy="27" r="12" fill="#dc7882"/>
+    <text x="16" y="60" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#fff">Loyalty</text>
+    <g fill="#fae2a8"><circle cx="20" cy="77" r="2"/><circle cx="28" cy="77" r="2"/><circle cx="36" cy="77" r="2"/><circle cx="44" cy="77" r="2"/></g>
+  </g>
+</svg>

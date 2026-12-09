@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#6555b5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="shadow" x="-25%" y="-35%" width="150%" height="190%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#201945" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <g fill="none" stroke="#6555b5" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M142 76 C173 51 214 55 243 83"/>
+    <path d="M301 133 C326 170 320 214 292 242"/>
+    <path d="M226 277 C200 305 146 304 119 277"/>
+    <path d="M57 225 C30 181 39 134 72 105"/>
+  </g>
+  <g fill="#fff" filter="url(#shadow)">
+    <rect x="54" y="71" width="101" height="38" rx="19"/>
+    <rect x="192" y="91" width="137" height="38" rx="19"/>
+    <rect x="207" y="242" width="111" height="38" rx="19"/>
+    <rect x="25" y="228" width="157" height="38" rx="19"/>
+    <rect x="109" y="136" width="141" height="82" rx="22" fill="#443a9d"/>
+  </g>
+  <g fill="#302753" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="17">
+    <text x="86" y="96">Ordine</text>
+    <text x="224" y="116">Pagamento</text>
+    <text x="237" y="267">Rinnovo</text>
+    <text x="54" y="253">Fidelizzazione</text>
+    <text x="179.5" y="199" text-anchor="middle" fill="#fff" font-size="20">Global Subs</text>
+  </g>
+  <g fill="none" stroke="#6555b5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M65 85h13l-1 12H66l-1-12Zm3 0v-2a3.5 3.5 0 0 1 7 0v2"/>
+    <rect x="201" y="104" width="17" height="12" rx="2"/><path d="M202 108h15m-12 5h4"/>
+    <path d="M217 259a6.3 6.3 0 1 1 1.6 6m-2.2-2v-4h4"/>
+    <path d="M39 253c-2-2-7-5-7-9 0-4 5-6 7-2 2-4 7-2 7 2 0 4-5 7-7 9Z"/>
+  </g>
+  <g fill="none" stroke="#f8e394" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M163 174c-6 0-10-4-10-9s3-9 9-9c2-7 8-11 15-10 6 1 11 5 12 11 5 0 9 4 9 9s-4 8-9 8Z"/>
+    <path d="m171 161 4 4 8-8"/>
+  </g>
+</svg>

@@ -79,3 +79,72 @@
 @media (max-width: 640px) {
   .abb-capture-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+.abb-hero-motion {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: min(94%, 490px);
+  aspect-ratio: 1;
+  border: 1px solid rgb(255 255 255 / 54%);
+  border-radius: 50%;
+  background: #e7f2e7;
+  box-shadow: inset 0 0 0 9px rgb(255 255 255 / 35%);
+}
+
+.abb-hero-motion video { width: 96%; }
+
+.abb-capture {
+  padding: 0;
+  text-align: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.abb-capture-image {
+  display: grid;
+  place-items: center;
+  width: min(100%, 330px);
+  margin-inline: auto;
+  aspect-ratio: 1;
+  border: 1px solid #bad6ca;
+  border-radius: 50%;
+  background: #deeee4;
+  overflow: visible;
+}
+
+.abb-capture-image img {
+  width: 88%;
+  border: 1px solid #d5e0dc;
+  border-radius: 6px;
+  box-shadow: 0 8px 18px rgb(32 79 65 / 14%);
+}
+
+.abb-capture figcaption { padding-top: 16px; }
+
+.ed-feature-media .abb-device-pair {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.ed-feature-media .abb-device-pair .abb-desktop {
+  display: block;
+  width: 81%;
+  height: auto;
+  margin-right: auto;
+  border: 1px solid #c9d6d2;
+  border-radius: 6px;
+}
+
+.ed-feature-media .abb-device-pair .abb-mobile {
+  position: absolute;
+  right: 0;
+  bottom: -3%;
+  width: 28%;
+  height: auto;
+  border: 2px solid #28483d;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgb(28 69 55 / 14%);
+}

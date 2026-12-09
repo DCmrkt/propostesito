@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <g stroke="#648f81" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M92 68q0 26 40 39m49-51v49m88-37q0 26-40 39"/>
+  </g>
+  <g fill="#fff" stroke="#286956" stroke-width="2">
+    <circle cx="92" cy="68" r="13"/><circle cx="181" cy="56" r="13"/><circle cx="269" cy="68" r="13"/>
+  </g>
+  <g fill="#418572"><circle cx="92" cy="68" r="5"/><circle cx="181" cy="56" r="5"/><circle cx="269" cy="68" r="5"/></g>
+  <path d="M52 105h256l-36 56H88z" fill="#fffdf5" stroke="#679688" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M93 171h174l-32 52H125z" fill="#96c7ad" stroke="#477e69" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M131 233h98l-39 44h-20z" fill="#286956"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" fill="#214d41">
+    <text x="180" y="142" font-size="21">Dati CRM</text>
+    <text x="180" y="203" font-size="17">Segmentazione</text>
+    <text x="180" y="307" font-size="19">Offerta mirata</text>
+  </g>
+  <g stroke="#fff5c3" fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 242v20m-7-7 7 7 7-7"/>
+  </g>
+</svg>
