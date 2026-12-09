@@ -327,77 +327,142 @@ Per i file, verificate la prima colonna.
 Deve contenere il codice corretto
 
 70
-00:04:40.567 --> 00:04:44.767
+00:04:40.567 --> 00:04:44.700
 per la dimensione scelta, altrimenti gli
 elementi non vengono trovati.
 
 71
-00:04:47.000 --> 00:04:51.933
+00:04:47.100 --> 00:04:51.067
+Vediamo come cambiare il centro
+beneficiario di una campagna.
+
+72
+00:04:51.067 --> 00:04:56.667
+In Ricerca campagne, impostate il filtro
+Codice campagna ed eseguite la ricerca.
+
+73
+00:04:57.400 --> 00:05:01.433
+Sopra i risultati, fate clic su Aggiorna
+massivamente.
+
+74
+00:05:02.167 --> 00:05:04.600
+Controllate Campagne estratte.
+
+75
+00:05:04.600 --> 00:05:06.333
+Nell’esempio è una.
+
+76
+00:05:06.333 --> 00:05:10.633
+Nel campo scegliete Commessa e come valore
+selezionate Generico.
+
+77
+00:05:11.367 --> 00:05:13.367
+Fate clic su Aggiungi.
+
+78
+00:05:13.367 --> 00:05:16.800
+La coppia Commessa e Generico compare in
+griglia.
+
+79
+00:05:17.533 --> 00:05:21.000
+Controllate la riga, poi premete Aggiorna
+dati.
+
+80
+00:05:21.733 --> 00:05:25.633
+Leggete le avvertenze e premete Procedi
+con l’aggiornamento.
+
+81
+00:05:26.367 --> 00:05:30.133
+Nella colonna Righe, uno indica una
+campagna aggiornata.
+
+82
+00:05:30.133 --> 00:05:32.800
+La spunta verde conferma l’esito.
+
+83
+00:05:33.533 --> 00:05:36.067
+Riaprite la scheda della campagna.
+
+84
+00:05:36.067 --> 00:05:40.933
+In Destinazione, verificate che Centro
+Beneficiario riporti Generico.
+
+85
+00:05:43.700 --> 00:05:48.633
 Posso annullare un aggiornamento? No,
 l'operazione è irreversibile. Il
 
-72
-00:04:51.933 --> 00:04:55.500
+86
+00:05:48.633 --> 00:05:52.200
 ripristino dei dati originali è possibile
 solo con un intervento dedicato,
 
-73
-00:04:55.500 --> 00:04:56.767
+87
+00:05:52.200 --> 00:05:53.467
 che ha costi aggiuntivi.
 
-74
-00:04:57.167 --> 00:05:01.800
+88
+00:05:53.867 --> 00:05:58.500
 Perché il pulsante "Aggiungi" è grigio?
 Manca il campo, manca il valore
 
-75
-00:05:01.800 --> 00:05:05.467
+89
+00:05:58.500 --> 00:06:02.167
 oppure il valore non è nel formato giusto.
 Controllate il messaggio sotto la
 
-76
-00:05:05.467 --> 00:05:06.167
+90
+00:06:02.167 --> 00:06:02.867
 casella.
 
-77
-00:05:07.733 --> 00:05:12.667
+91
+00:06:04.433 --> 00:06:09.367
 Un campo è andato in errore: devo rifare
 tutto? No. Gli altri campi sono
 
-78
-00:05:12.667 --> 00:05:16.667
+92
+00:06:09.367 --> 00:06:13.367
 stati aggiornati comunque. Riaprite
 l'Updater e ripetete solo il campo in
 
-79
-00:05:16.667 --> 00:05:17.267
+93
+00:06:13.367 --> 00:06:13.967
 errore.
 
-80
-00:05:17.633 --> 00:05:22.533
+94
+00:06:14.333 --> 00:06:19.233
 Che separatore uso per i decimali? La
 virgola, come in Excel italiano: 12,50.
 
-81
-00:05:23.033 --> 00:05:26.133
+95
+00:06:19.733 --> 00:06:22.833
 Perché dalla ricerca campagne non posso
 usare Query Builder o File?
 
-82
-00:05:26.433 --> 00:05:31.200
+96
+00:06:23.133 --> 00:06:27.900
 Arriveranno con un prossimo rilascio. Per
 ora usate la voce Updater nel menu.
 
-83
-00:05:31.467 --> 00:05:35.833
+97
+00:06:28.167 --> 00:06:32.533
 Si sa chi ha fatto un aggiornamento? Sì.
 Ogni operazione viene registrata con
 
-84
-00:05:35.833 --> 00:05:39.600
+98
+00:06:32.533 --> 00:06:36.300
 il nome dell'utente e sugli elementi
 vengono aggiornati data e utente di ultima
 
-85
-00:05:39.600 --> 00:05:40.367
+99
+00:06:36.300 --> 00:06:37.067
 modifica.
