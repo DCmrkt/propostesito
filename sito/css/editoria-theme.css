@@ -432,10 +432,6 @@
   background-color: color-mix(in srgb, var(--hvd-blush) 88%, var(--hvd-coral));
 }
 
-.editoria-page .dc-client-list li {
-  background-color: var(--hvd-blush);
-}
-
 .editoria-page .dc-home-contact-intro h2 {
   letter-spacing: -.03em;
 }
